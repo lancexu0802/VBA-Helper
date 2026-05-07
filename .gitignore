@@ -1,0 +1,27 @@
+# python
+__pycache__/
+*.pyc
+
+# env
+.env
+venv/
+.venv/
+
+# logs
+*.log
+
+# mac
+.DS_Store
+
+# vscode
+.vscode/
+
+# excel
+*.xlsx
+
+# html
+*.html
+
+# downloads
+downloads/
+unzipped/
